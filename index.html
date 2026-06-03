@@ -4,78 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio cá nhân của Tô Thịnh Phát" />
-  <title>Tô Thịnh Phát | Portfolio</title>
+  <title>Portfolio | Tô Thịnh Phát</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Trang chính"><span>TP</span><strong>Tô Thịnh Phát</strong></a>
-    <button class="nav-toggle" aria-label="Mở menu" aria-expanded="false"><i></i><i></i><i></i></button>
-    <nav class="top-nav" aria-label="Điều hướng chính">
-      <a href="#about">About</a><a href="#cv">CV</a><a href="#products">My Product</a><a href="#contact">Contact</a>
-    </nav>
-  </header>
+<body data-page="home">
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Trang chính"><span>TP</span><strong>Tô Thịnh Phát</strong></a>
+  <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="top-nav" aria-label="Điều hướng chính">
+    <a href="about.html" data-page="about">About Us</a>
+    <a href="cv.html" data-page="cv">CV</a>
+    <a href="products.html" data-page="products">My Product</a>
+    <a href="contact.html" data-page="contact">Contact</a>
+  </nav>
+</header>
 
-  <aside class="sidebar" aria-label="Điều hướng nhanh">
-    <a class="side-link is-active" href="#home" data-target="home"><svg viewBox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8v9.7a.5.5 0 0 1-.5.5H15v-6H9v6H3.5a.5.5 0 0 1-.5-.5z"/></svg><span>Home</span></a>
-    <a class="side-link" href="#about" data-target="about"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9a8 8 0 0 1 16 0z"/></svg><span>About</span></a>
-    <a class="side-link" href="#cv" data-target="cv"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 3.5V8h4.5M9 12h7M9 16h7M9 20h5"/></svg><span>CV</span></a>
-    <a class="side-link" href="#products" data-target="products"><svg viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v11H4zM2 19h20v1H2z"/></svg><span>Products</span></a>
-    <a class="side-link" href="#contact" data-target="contact"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM5 6l7 6 7-6"/></svg><span>Contact</span></a>
-  </aside>
-
-  <main class="page-shell">
-    <section class="page-section hero is-visible" id="home" data-page>
-      <div class="hero-copy">
-        <p class="eyebrow">Portfolio cá nhân</p>
-        <h1>Tô Thịnh Phát</h1>
-        <p class="lead">Sinh viên lập trình web tập trung xây dựng giao diện rõ ràng, dễ dùng và có trải nghiệm chuyển trang mượt mà.</p>
-        <div class="hero-actions"><a class="primary-btn" href="#products">Xem sản phẩm</a><a class="ghost-btn" href="#contact">Liên hệ</a></div>
-        <div class="social-row" aria-label="Mạng xã hội cá nhân">
-          <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.2.8-.6v-2.1c-3.4.7-4.1-1.4-4.1-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1 1.7-.1 2.1-.5.1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 4.4 6c-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.1 11.1 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .4.3.8 1 .8 2.1V22c0 .4.2.7.8.6A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.9 3.5a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8ZM3 9.8h3.8v10.7H3Zm6 0h3.7v1.5h.1c.5-.9 1.8-1.8 3.7-1.8 4 0 4.7 2.6 4.7 6v5h-3.8v-4.4c0-1.1 0-2.4-1.5-2.4s-1.7 1.1-1.7 2.3v4.5H9Z"/></svg></a>
-          <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3.1 0-5 1.9-5 5v2H6v4h3v7h4v-7h3.2l.8-4h-4V9c0-.7.3-1 1-1Z"/></svg></a>
-        </div>
-      </div>
-      <div class="hero-visual" aria-hidden="true"><div class="portrait"><span>TP</span></div><div class="stat stat-top"><strong>4+</strong><span>Dự án học tập</span></div><div class="stat stat-bottom"><strong>100%</strong><span>Responsive</span></div></div>
-    </section>
-
-    <section class="page-section" id="about" data-page>
-      <div class="section-heading"><p class="eyebrow">About Us</p><h2>Giới thiệu bản thân</h2></div>
-      <div class="about-grid">
-        <article class="info-panel"><h3>Mục tiêu nghề nghiệp</h3><p>Mình muốn trở thành lập trình viên web có khả năng biến ý tưởng thành sản phẩm hoàn chỉnh, dễ sử dụng và có giá trị thực tế cho người dùng.</p></article>
-        <article class="info-panel"><h3>Kỹ năng chính</h3><ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive UI</li><li>GitHub Pages</li></ul></article>
-        <article class="info-panel"><h3>Phong cách làm việc</h3><p>Cẩn thận, chủ động học hỏi, ưu tiên giao diện gọn gàng và luôn kiểm tra lại trải nghiệm trên nhiều kích thước màn hình.</p></article>
-      </div>
-    </section>
-
-    <section class="page-section" id="cv" data-page>
-      <div class="section-heading"><p class="eyebrow">CV</p><h2>Thông tin học tập và kinh nghiệm</h2></div>
-      <div class="cv-layout">
-        <div class="timeline"><article><span>2024 - nay</span><h3>Sinh viên Công nghệ thông tin</h3><p>Học nền tảng lập trình, thiết kế giao diện web, quản lý mã nguồn với Git và triển khai website tĩnh.</p></article><article><span>2025</span><h3>Web Portfolio cá nhân</h3><p>Xây dựng website giới thiệu bản thân, sản phẩm học tập, CV và biểu mẫu liên hệ.</p></article><article><span>2026</span><h3>Frontend Practice</h3><p>Thực hành UI responsive, animation nhẹ, quản lý tương tác người dùng bằng JavaScript thuần.</p></article></div>
-        <div class="cv-card"><h3>Thông tin nhanh</h3><dl><div><dt>Họ tên</dt><dd>Tô Thịnh Phát</dd></div><div><dt>Vị trí</dt><dd>Frontend Developer Intern</dd></div><div><dt>Email</dt><dd>tothinhphat@example.com</dd></div><div><dt>Địa điểm</dt><dd>Việt Nam</dd></div></dl><a class="primary-btn" href="#contact">Gửi lời nhắn</a></div>
-      </div>
-    </section>
-
-    <section class="page-section" id="products" data-page>
-      <div class="section-heading"><p class="eyebrow">My Product</p><h2>Sản phẩm nổi bật</h2></div>
-      <div class="product-grid">
-        <article class="product-card"><div class="product-art art-one"></div><h3>Portfolio Website</h3><p>Trang cá nhân có header, footer, sidebar, social links, CV và contact form.</p><a href="#home">Xem demo</a></article>
-        <article class="product-card"><div class="product-art art-two"></div><h3>Task Dashboard</h3><p>Giao diện quản lý công việc với trạng thái, bộ lọc và bố cục tối ưu cho việc theo dõi.</p><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></article>
-        <article class="product-card"><div class="product-art art-three"></div><h3>Landing Page</h3><p>Trang giới thiệu sản phẩm nhỏ, responsive và có lời kêu gọi hành động rõ ràng.</p><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></article>
-      </div>
-    </section>
-
-    <section class="page-section" id="contact" data-page>
-      <div class="section-heading"><p class="eyebrow">Contact</p><h2>Kết nối với mình</h2></div>
-      <div class="contact-layout">
-        <div class="contact-info"><a href="mailto:tothinhphat@example.com">tothinhphat@example.com</a><a href="tel:+84000000000">+84 000 000 000</a><p>Luôn sẵn sàng trao đổi về dự án học tập, thực tập frontend và các ý tưởng web thú vị.</p></div>
-        <form class="contact-form" id="contactForm"><label>Họ tên<input type="text" name="name" placeholder="Nhập họ tên" required /></label><label>Email<input type="email" name="email" placeholder="email@example.com" required /></label><label>Nội dung<textarea name="message" rows="5" placeholder="Bạn muốn trao đổi điều gì?" required></textarea></label><button class="primary-btn" type="submit">Gửi liên hệ</button><p class="form-status" role="status" aria-live="polite"></p></form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer"><span>© 2026 Tô Thịnh Phát</span><span>Portfolio deploy-ready for GitHub Pages</span></footer>
-  <script src="script.js"></script>
+<aside class="sidebar" aria-label="Điều hướng nhanh">
+  <a class="side-link" href="index.html" data-page="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8v9.7a.5.5 0 0 1-.5.5H15v-6H9v6H3.5a.5.5 0 0 1-.5-.5z"/></svg><span>Home</span></a>
+  <a class="side-link" href="about.html" data-page="about" aria-label="About"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9a8 8 0 0 1 16 0z"/></svg><span>About</span></a>
+  <a class="side-link" href="cv.html" data-page="cv" aria-label="CV"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 3.5V8h4.5M9 12h7M9 16h7M9 20h5"/></svg><span>CV</span></a>
+  <a class="side-link" href="products.html" data-page="products" aria-label="Products"><svg viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v11H4zM2 19h20v1H2z"/></svg><span>Products</span></a>
+  <a class="side-link" href="contact.html" data-page="contact" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM5 6l7 6 7-6"/></svg><span>Contact</span></a>
+</aside>
+<main class="page-shell">
+<section class="hero page-section">
+  <div class="hero-copy">
+    <p class="eyebrow">Portfolio cá nhân</p>
+    <h1>Tô Thịnh Phát</h1>
+    <p class="lead">Sinh viên lập trình web yêu thích Frontend, xây dựng giao diện rõ ràng, responsive và dễ sử dụng cho người dùng.</p>
+    <div class="hero-actions">
+      <a class="primary-btn" href="products.html">Xem sản phẩm</a>
+      <a class="ghost-btn" href="contact.html">Liên hệ</a>
+    </div>
+    <div class="social-row" aria-label="Mạng xã hội cá nhân">
+      <a href="https://github.com/ToThinhPhat" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.2.8-.6v-2.1c-3.4.7-4.1-1.4-4.1-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1 1.7-.1 2.1-.5.1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 4.4 6c-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.1 11.1 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .4.3.8 1 .8 2.1V22c0 .4.2.7.8.6A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/tothinhphat" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.9 3.5a2.4 2.4 0 1 1 0 4.8 2.4 2.4 0 0 1 0-4.8ZM3 9.8h3.8v10.7H3Zm6 0h3.7v1.5h.1c.5-.9 1.8-1.8 3.7-1.8 4 0 4.7 2.6 4.7 6v5h-3.8v-4.4c0-1.1 0-2.4-1.5-2.4s-1.7 1.1-1.7 2.3v4.5H9Z"/></svg></a>
+      <a href="https://www.facebook.com/tothinhphat" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3.1 0-5 1.9-5 5v2H6v4h3v7h4v-7h3.2l.8-4h-4V9c0-.7.3-1 1-1Z"/></svg></a>
+    </div>
+  </div>
+  <figure class="hero-visual"><img src="assets/hero-portfolio.svg" alt="Minh họa không gian làm việc portfolio" /></figure>
+</section>
+</main>
+<footer class="site-footer">
+  <span>© 2026 Tô Thịnh Phát</span>
+  <span>Portfolio deploy-ready for GitHub Pages</span>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>

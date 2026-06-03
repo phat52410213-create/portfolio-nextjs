@@ -1,22 +1,27 @@
 ﻿# Portfolio - Tô Thịnh Phát
 
-Website portfolio cá nhân đáp ứng yêu cầu bài tập:
+Website portfolio cá nhân đáp ứng yêu cầu bài tập bắt buộc.
 
-- Header, footer và sidebar/nav rõ ràng.
+## Nội dung đã có
+
+- Header, footer và sidebar/nav rõ ràng trên mọi trang.
 - Các icon social hoạt động và mở liên kết ngoài.
-- Các trang/mục: About Us, CV, My Product, Contact.
-- Chuyển trang mượt bằng hash navigation và JavaScript thuần.
-- Responsive cho desktop, tablet và mobile.
-- Sẵn sàng deploy miễn phí bằng GitHub Pages.
+- Các trang thật: Home, About Us, CV, My Product, Contact.
+- Contact form có validate HTML và phản hồi sau khi gửi.
+- Chuyển trang có hiệu ứng fade mượt bằng JavaScript.
+- Bố cục responsive cho desktop, tablet và mobile.
+- Visual assets nằm trong thư mục `assets/`.
+- Workflow GitHub Pages nằm trong `.github/workflows/pages.yml`.
+- Có lịch sử commit bằng Git.
 
 ## Chạy local
 
-Mở file `index.html` trực tiếp trong trình duyệt.
+Mở `index.html` trực tiếp trong trình duyệt, hoặc chạy một static server bất kỳ.
 
 ## Deploy GitHub Pages
 
 1. Tạo repository trên GitHub.
-2. Push các file `index.html`, `styles.css`, `script.js`, `README.md`.
+2. Push toàn bộ source lên branch `main`.
 3. Vào `Settings > Pages`.
-4. Chọn `Deploy from a branch`, branch `main`, folder `/root`.
-5. Lưu lại và chờ GitHub tạo link Pages.
+4. Chọn `GitHub Actions` làm nguồn deploy.
+5. Workflow sẽ tự publish website sau mỗi lần push.
